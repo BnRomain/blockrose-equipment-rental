@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Changed
+
+- Dependabot: every update, major ones included, merges automatically once the required checks pass, and its pull requests no longer request a review (the files it updates have no code owner)
+- Development tools updated: stylelint 18 with stylelint-config-standard 41 (bumped together, each one requires the other), ESLint 10.17, html-validate 11.29
+
 ## [1.1.0] - 2026-09-16
 
 ### Changed
